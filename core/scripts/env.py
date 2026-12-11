@@ -1,6 +1,6 @@
 Import("env", "projenv" )
 
-libs=env.GetProjectOption("lib_deps")
+libs = env.GetProjectOption("lib_deps", None) or []
 
 archsToCheck = ['YauS-stm32f1xx'  , 'YauS-stm32f4xx']
 
